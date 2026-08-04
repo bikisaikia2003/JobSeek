@@ -1,0 +1,35 @@
+[project]
+name = "skillnavigatemvp"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "asyncpg>=0.31.0",
+    "fastapi[standard]>=0.136.3",
+    "pgvector>=0.4.2",
+    "pydantic>=2.13.4",
+    "sqlalchemy>=2.0.50",
+    "langgraph>=1.0.0",
+    "langchain>=1.0.0",
+    "langchain-core>=1.4.0",
+    "langchain-google-genai>=1.1.14",
+    "langchain-community>=0.4",
+    "langchain-mcp-adapters",
+    "pymupdf4llm",
+    "psycopg[binary]>=3.3.4",
+    "langchain-groq",
+    "sentence-transformers",
+    "bcrypt>=5.0.0",
+]
+
+[dependency-groups]
+dev = [
+    "alembic>=1.18.5",
+    "httpx>=0.28.1",
+    "pytest>=9.0.3",
+    "pytest-asyncio>=1.4.0",
+]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
